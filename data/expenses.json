@@ -1,0 +1,47 @@
+[
+  {
+    "id": "expense-001",
+    "description": "Updated Groceries",
+    "amount": 19000,
+    "category": "Food",
+    "date": "2026-12-16",
+    "createdAt": "2026-12-10T10:00:00.000Z",
+    "updatedAt": "2026-12-17T00:01:13.071Z"
+  },
+  {
+    "id": "expense-002",
+    "description": "Taxi ride",
+    "amount": 2500,
+    "category": "Transport",
+    "date": "2026-12-11",
+    "createdAt": "2026-12-11T10:00:00.000Z",
+    "updatedAt": "2026-12-11T10:00:00.000Z"
+  },
+  {
+    "id": "expense-003",
+    "description": "Internet bill",
+    "amount": 5000,
+    "category": "Utilities",
+    "date": "2026-12-12",
+    "createdAt": "2026-12-12T10:00:00.000Z",
+    "updatedAt": "2026-12-12T10:00:00.000Z"
+  },
+  {
+    "id": "expense-004",
+    "description": "New headphones",
+    "amount": 12000,
+    "category": "Shopping",
+    "date": "2026-12-13",
+    "createdAt": "2026-12-13T10:00:00.000Z",
+    "updatedAt": "2026-12-13T10:00:00.000Z"
+  },
+  {
+    "id": "expense-005",
+    "description": "Coffee",
+    "amount": 1500,
+    "category": "Food",
+    "date": "2026-12-14",
+    "createdAt": "2026-12-14T10:00:00.000Z",
+    "updatedAt": "2026-12-14T10:00:00.000Z"
+  }
+]

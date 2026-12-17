@@ -1,0 +1,14 @@
+
+{
+  "name": "assignment1-expenses",
+  "version": "1.0.0",
+  "description": "Expenses REST API using pure Node.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "type": "commonjs"
+}
