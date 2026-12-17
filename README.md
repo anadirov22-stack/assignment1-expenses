@@ -4,8 +4,10 @@
 
 This project is a REST API for managing personal expenses, developed using pure Node.js without external frameworks.
 
-**Assignment:** Server-Side Programming Fundamentals
-**Variant:** 9
+**Student Name:** Ali Nadirov  
+**Group:** SE-2535  
+**Assignment:** Server-Side Programming Fundamentals  
+**Variant:** 9  
 **Resource:** Expenses
 
 ## Technologies Used
@@ -18,10 +20,11 @@ This project is a REST API for managing personal expenses, developed using pure 
 
 ## Project Structure
 
-```text
 assignment1-expenses/
 ├── data/
 │   └── expenses.json
+├── postman/
+│   └── expenses-api.postman_collection.json
 ├── src/
 │   ├── server.js
 │   ├── router.js
@@ -32,7 +35,6 @@ assignment1-expenses/
 ├── .gitignore
 ├── package.json
 └── README.md
-```
 
 ## Installation and running
 
@@ -101,3 +103,13 @@ Invalid requests return HTTP 400. Missing expenses return HTTP 404.
 ## Testing
 
 API endpoints were tested using Postman.
+
+## Postman Collection
+
+The Postman collection is available in:
+
+`postman/expenses-api.postman_collection.json`
+
+The collection includes all API endpoints and error-handling test cases.
+
+To use it, import the JSON file into Postman.
