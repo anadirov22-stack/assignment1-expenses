@@ -1,13 +1,13 @@
 [
   {
-    "id": "expense-001",
-    "description": "Updated Groceries",
-    "amount": 19000,
-    "category": "Food",
-    "date": "2026-12-16",
-    "createdAt": "2026-12-10T10:00:00.000Z",
-    "updatedAt": "2026-12-17T00:01:13.071Z"
-  },
+  "id": "expense-001",
+  "description": "Groceries",
+  "amount": 15000,
+  "category": "Food",
+  "date": "2026-12-10",
+  "createdAt": "2026-12-10T10:00:00.000Z",
+  "updatedAt": "2026-12-10T10:00:00.000Z"
+},
   {
     "id": "expense-002",
     "description": "Taxi ride",

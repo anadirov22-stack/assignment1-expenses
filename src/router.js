@@ -18,6 +18,9 @@ async function router(req, res) {
         if (method === 'GET') {
             return sendJson(res, 200, {
                 message: 'Expenses API',
+                student: 'Ali Nadirov',
+                group: 'SE-2535',
+                variant: 9,
                 resource: 'Expenses',
                 endpoints: [
                     'GET /api/expenses',
